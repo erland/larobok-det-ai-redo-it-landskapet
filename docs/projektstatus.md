@@ -54,3 +54,5 @@ Kapitel 12 har genomgått en korrigeringsomgång och slutläsning. Versionsbunde
 Revision 28: kapitel 0, 1, 2, 3, 4, 8, 11 och 12 har korrigerats och godkänts på nytt; övriga fem textkapitel är oförändrade. Källregistret har fått korta länkar med oförändrade destinationer.
 
 Revision 29: användarens godkända omslagsbild har införts byte för byte utan ny bildgenerering eller bildbearbetning.
+
+Revision 30 (PUB-01): överfört korrigeringar från Modern dataarkitektur (PR #2–4) för fontconfig, TeX Gyre Pagella, PDF-rubriknumrering och innehållsförteckning, EPUB-rubriker och exportvalidering. EPUB-kontrollen kräver exakt kapitel 1–12. Build Preview körs även vid pull request; Inkscape installeras i båda byggflödena. Manuskript, källregister, granskningsprotokoll och omslag oförändrade. GitHub-bygge och visuell publiceringskontroll återstår.
