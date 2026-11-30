@@ -4,7 +4,10 @@ h1, h2, h3 { line-height: 1.2; }
 h1 { text-align: center; margin: 1.2em 0 0.7em; }
 img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; width: 100%; }
-th, td { border: 1px solid #999; padding: 0.35em 0.5em; vertical-align: top; }
+th, td { border: none; padding: 0.55em 0.5em; vertical-align: top; }
+thead th, thead td { border-bottom: 2px solid #777; background: rgba(128,128,128,0.12); }
+tbody td, tbody th { border-bottom: 1px solid #999; }
+tbody:last-child tr:last-child > * { border-bottom: 2px solid #777; }
 pre { white-space: pre-wrap; padding: 0.7em; }
 
 /* EPUB-läsaren styr sidans text- och bakgrundsfärger, inklusive mörkt läge. */

@@ -56,3 +56,5 @@ Revision 28: kapitel 0, 1, 2, 3, 4, 8, 11 och 12 har korrigerats och godkänts p
 Revision 29: användarens godkända omslagsbild har införts byte för byte utan ny bildgenerering eller bildbearbetning.
 
 Revision 30 (PUB-01): överfört korrigeringar från Modern dataarkitektur (PR #2–4) för fontconfig, TeX Gyre Pagella, PDF-rubriknumrering och innehållsförteckning, EPUB-rubriker och exportvalidering. EPUB-kontrollen kräver exakt kapitel 1–12. Build Preview körs även vid pull request; Inkscape installeras i båda byggflödena. Manuskript, källregister, granskningsprotokoll och omslag oförändrade. GitHub-bygge och visuell publiceringskontroll återstår.
+
+Revision 31 (PUB-02): horisontella radavskiljare, tonad rubrikrad och luftigare tabeller i PDF och EPUB. PDF behåller Pandocs longtable och upprepade tabellrubriker; breda tabeller får mindre text och svensk avstavning. Manuskript, källregister, granskningsprotokoll och omslag oförändrade. Ordinarie GitHub-bygge och visuell slutkontroll återstår.

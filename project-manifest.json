@@ -1,5 +1,5 @@
 {
-  "canonical_zip_name": "ai-redo-it-landskapet-r030.zip",
+  "canonical_zip_name": "ai-redo-it-landskapet-r031.zip",
   "chapters": {
     "count": 13,
     "hashes": {
@@ -27,17 +27,16 @@
       "docs/projektstatus.md",
       "project-index.md",
       "publishing/epub.css",
-      "publishing/fix-epub-after-pandoc.py",
-      "publishing/pdf-template.tex",
-      "scripts/validate_exports.py"
+      "publishing/pdf-filter.lua",
+      "publishing/pdf-template.tex"
     ],
-    "operation": "PUB-01: korrigerad PDF- och EPUB-export från Modern dataarkitektur",
-    "source_revision": 29
+    "operation": "PUB-02: tydligare tabellayout i PDF och EPUB",
+    "source_revision": 30
   },
-  "parent_revision": 29,
+  "parent_revision": 30,
   "project_id": "0a26ba83-3f72-452d-9776-142b0f4a60bb",
   "project_slug": "ai-redo-it-landskapet",
-  "revision": 30,
+  "revision": 31,
   "schema_version": 1,
   "template": false,
   "tracked_files": {
@@ -46,12 +45,12 @@
       "sha256": "56c504376f59ec4a5a7ab59ab29be43784f636f832af5c6e98f14b694c15afb7"
     },
     ".github/workflows/02-build-preview.yml": {
-      "bytes": 1203,
-      "sha256": "703cec8f284eeeb6d3812612a1aa5a010399089facd568bd39dc5f1b13b9e2fe"
+      "bytes": 1225,
+      "sha256": "671f2b38ca0c20ae27cca3c2e80d8abb8f9947664c8771f6a970076811dc3045"
     },
     ".github/workflows/03-release.yml": {
-      "bytes": 1690,
-      "sha256": "74ed2ed351c80ea5cc6be4ba0c24a8739790f99663bcda182948e9da463535cd"
+      "bytes": 1712,
+      "sha256": "dbc777db3d57d9a3c3eac8fb36576909fee5e130ee9f5ed20327fd7bfc5191b6"
     },
     "README.md": {
       "bytes": 2626,
@@ -182,8 +181,8 @@
       "sha256": "8e59550f63c0e3cb3f3a664aab8b3e39f3dac355d7134ead8599de4a60463abc"
     },
     "docs/projektstatus.md": {
-      "bytes": 5474,
-      "sha256": "9094ebd89da6627c185958cc207589d1120e2445bf8ca6b5fe21be13735807b1"
+      "bytes": 5831,
+      "sha256": "77a00227d72ede5198b00d42eb17b0cf62660f367642c6f1ebef45fa340cd70a"
     },
     "docs/quality-checklist.md": {
       "bytes": 3263,
@@ -266,32 +265,32 @@
       "sha256": "f46cb68df4c310e24d7ceb62ba1f6c4eed5c6bb9ff11c7c5ff85dd33b3094d58"
     },
     "project-index.md": {
-      "bytes": 1243,
-      "sha256": "21541a26f3fedaf523c41e26762f80ed884416ce445a4c4e358713be85b5bf80"
+      "bytes": 1294,
+      "sha256": "d356fd0a8c915e9d6d55200b368ab84fe29820ca27b7a4686961bbe30496df96"
     },
     "publishing/build-notes.md": {
       "bytes": 439,
       "sha256": "41ea9b200a768f1f55a5fd86ee6a278907f994274ca548cf742225579e50202c"
     },
     "publishing/epub.css": {
-      "bytes": 794,
-      "sha256": "e830478081c9b5f42e475e76cd1658f0e3d24476a3dd7387b4bf560a374798ec"
+      "bytes": 998,
+      "sha256": "aec3948299a0e975b04682e0b2c251f7f4762c7f2e9870d150256507d9771404"
     },
     "publishing/fix-epub-after-pandoc.py": {
       "bytes": 4095,
       "sha256": "f5eceedd521ec860b305ca6f0586d2895b0ddaa8fc8a71cae5273f4fa39831ce"
     },
     "publishing/pdf-filter.lua": {
-      "bytes": 2187,
-      "sha256": "d1386495705a3f519f872f9e355869341e78b5bc0d47b6ed6137f86cc6229a65"
+      "bytes": 3806,
+      "sha256": "54550e977879983ceb0ed0e109f68ea7e698a1155578cb5dd6ef00be265efaad"
     },
     "publishing/pdf-template.tex": {
-      "bytes": 3035,
-      "sha256": "66859619a3dcb3e0f4525b77f70232db96721a336bda3ba6ea01337dbab98df7"
+      "bytes": 3407,
+      "sha256": "099a2d95f2edce1f20ac16dc465e0dc9ead4d53942411dd1a7b68f3b184ba4a0"
     },
     "revision-log.md": {
-      "bytes": 12551,
-      "sha256": "31309d0411f1457055635af96a45346e402a8d340d77a3a7208abf3547b3c3ee"
+      "bytes": 12870,
+      "sha256": "e3a8a724608a5edd28ee5c4616e44a1e8f0ca1da1d0f0b710f14d1ea3fd2a8d8"
     },
     "scripts/book_references.py": {
       "bytes": 4622,
@@ -330,5 +329,5 @@
       "sha256": "7bfc4efda9947a855c979019864423f80d47e531d92855d02f64643a0887208a"
     }
   },
-  "updated_at": "2026-11-30T14:30:12Z"
+  "updated_at": "2026-11-30T14:50:04Z"
 }

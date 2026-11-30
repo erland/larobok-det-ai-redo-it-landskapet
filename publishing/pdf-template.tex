@@ -1,5 +1,6 @@
 \documentclass[11pt,openany]{book}
 \usepackage{fontspec}
+\usepackage[swedish]{babel}
 \defaultfontfeatures{Ligatures=TeX}
 $if(pdf-font-dir)$
 \setmainfont[Path=$pdf-font-dir$/,Extension=.otf,UprightFont=texgyrepagella-regular,BoldFont=texgyrepagella-bold,ItalicFont=texgyrepagella-italic,BoldItalicFont=texgyrepagella-bolditalic]{texgyrepagella}
@@ -7,7 +8,12 @@ $else$
 \setmainfont{TeX Gyre Pagella}
 $endif$
 \usepackage[paperwidth=$bookpaperwidth$,paperheight=$bookpaperheight$,inner=20mm,outer=18mm,top=20mm,bottom=22mm,headsep=5mm,footskip=9mm]{geometry}
-\usepackage{graphicx}\usepackage{microtype}\usepackage{setspace}\usepackage{parskip}\usepackage{fancyhdr}\usepackage[hidelinks]{hyperref}\usepackage{bookmark}\usepackage{tocloft}\usepackage{ragged2e}\usepackage{xcolor}\usepackage{longtable}\usepackage{booktabs}\usepackage{array}\usepackage{calc}\usepackage{etoolbox}
+\usepackage{graphicx}\usepackage{microtype}\usepackage{setspace}\usepackage{parskip}\usepackage{fancyhdr}\usepackage[hidelinks]{hyperref}\usepackage{bookmark}\usepackage{tocloft}\usepackage{ragged2e}\usepackage{xcolor}\usepackage{longtable}\usepackage{booktabs}\usepackage{colortbl}\usepackage{array}\usepackage{calc}\usepackage{etoolbox}
+% PUB-02: horizontal table rules and comfortable row spacing.
+\definecolor{booktablerule}{gray}{0.65}
+\definecolor{booktablehead}{gray}{0.92}
+\newcommand{\booktablerowrule}{\arrayrulecolor{booktablerule}\specialrule{0.4pt}{2pt}{2pt}\arrayrulecolor{black}}
+\AtBeginEnvironment{longtable}{\renewcommand{\arraystretch}{1.15}}
 \hypersetup{pdfkeywords={Version $version$}}
 \setstretch{1.24}\setlength{\parindent}{0pt}\setlength{\parskip}{0.5em plus 0.08em minus 0.04em}\setlength{\emergencystretch}{1.5em}\widowpenalty=10000\clubpenalty=10000\displaywidowpenalty=10000\raggedbottom
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}

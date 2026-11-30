@@ -2,7 +2,7 @@
 
 - Titel: Det AI-redo IT-landskapet
 - Profil: factbook / strategic_technical_factbook
-- Revision: 30
+- Revision: 31
 - Kapitelplan: `docs/kapitelplan.md` (12 kapitel)
 - Inledning: automatiskt granskad och godkänd
 - Kapitel 1: automatiskt granskat och godkänt
@@ -22,4 +22,5 @@
 - EPUB/PDF: ej skapade
 - Bokövergripande granskning: genomförd; `docs/bokovergripande-granskning.md`
 - PUB-01: exportkorrigeringar från Modern dataarkitektur införda; förhandsbygge körs även vid PR.
+- PUB-02: förbättrad tabellayout i PDF och EPUB.
 - Nästa steg: verifierad PDF-/EPUB-export i GitHub Actions och visuell kontroll

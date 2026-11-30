@@ -51,3 +51,37 @@ end
 function Plain(el)
   return inline_illustration(el)
 end
+
+
+-- Keep Pandoc's native longtable (including repeated headers and page breaks).
+-- Add a thin rule only between body rows, never inside a cell or after the last row.
+function Table(el)
+  local tex = pandoc.write(pandoc.Pandoc({el}), "latex")
+  local before, body, after = tex:match("^(.-\\endlastfoot\n)(.-)(\\end{longtable}.*)$")
+  if not before then error("PUB-02: unexpected Pandoc longtable structure") end
+  before = before:gsub("\\toprule\\noalign{}\n", "\\toprule\\noalign{}\n\\rowcolor{booktablehead}\n", 1)
+  local expected = 0
+  for _, b in ipairs(el.bodies) do
+    expected = expected + #b.head + #b.body
+  end
+  -- Pandoc's simple Markdown table rows end with a double backslash and newline.
+  -- Match the writer's exact row count; fail rather than modifying unknown layouts.
+  local terminator = "\\\\\n"
+  local count = 0
+  local decorated = body:gsub(terminator, function(rowend)
+    count = count + 1
+    if count < expected then return rowend .. "\\booktablerowrule\n" end
+    return rowend
+  end)
+  if count ~= expected then
+    error("PUB-02: unexpected longtable row count: " .. count .. " / " .. expected)
+  end
+  local result = before .. decorated .. after
+  if #el.colspecs >= 5 then
+    -- Preserve column count while giving wide comparison tables more room.
+    result = result:gsub("\\raggedright\\arraybackslash", "\\RaggedRight\\arraybackslash\\hspace{0pt}")
+    result = result:gsub("\\raggedright\n", "\\RaggedRight\\hspace{0pt}\n")
+    result = "\\begingroup\\footnotesize\\setlength{\\tabcolsep}{3pt}\n" .. result .. "\n\\endgroup"
+  end
+  return pandoc.RawBlock("latex", result)
+end
