@@ -1,0 +1,31 @@
+{
+  "blockers": [],
+  "chapter": "06-infrastruktur-och-applikationsplattformar.md",
+  "chapter_sha256": "cdab00a3d3c33c0603c96114f9d840fde6846c0ec786f5841f90b6080a82d1e1",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 14,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska alternativ och hypotetiskt placeringscase, utan installationsanvisningar.",
+    "consistency": "Canon, kapitelplan, inledning och tidigare resonemang om arbetslaster, dimensionering och starttid kontrollerade. Modellspecifika förmågor lämnas till kapitel 8 och tvärgående skydd till kapitel 10.",
+    "editorial": "Slutläsning; inga arbetsnoteringar, produktkrav eller omotiverade plattformsinvesteringar.",
+    "facts": "Acceleratorresurser, kvoter, tillträde, placering, prioritering, egna skalningsmått och Slurm kontrollerade. Placeringscase logiskt verifierat. Heterogenitet beskrivs inte som ny i sig.",
+    "illustrations": "Avstängda enligt godkänd plan; två jämförelsetabeller.",
+    "language": "Språklig korrigering av namnrymd, förtydligad avslutning.",
+    "sources": "K034–K039 återkontrollerade i respektive originaldokumentation; K040 tillagd för topologibaserad schemaläggning.",
+    "structure": "Gemensamma förmågor, kapacitetsprofiler, resursstyrning, skalning, självservice och vägval i logisk ordning."
+  },
+  "status": "approved_auto",
+  "summary": "En korrigeringsomgång och slutläsning. Sex befintliga källor återkontrollerade och en kompletterande källa. Inga blockerande brister; intern redaktionell granskning med källkontroll, inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T12:37:07+00:00"
+}

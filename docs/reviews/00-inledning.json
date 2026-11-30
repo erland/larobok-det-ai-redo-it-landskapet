@@ -1,0 +1,33 @@
+{
+  "blockers": [],
+  "chapter": "00-inledning.md",
+  "chapter_sha256": "79d1a5e6e83e75abbafc227aebcd45f7a98cf82ffdb41f59c180881402d45acc",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "not_applicable",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "not_applicable",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "fact_justification": "Scenariot beskriver villkorade arkitekturella möjligheter och inte faktiska organisationer eller ovillkorliga tekniska krav. Inga specifika empiriska eller tidskänsliga påståenden förekommer. Kontroll mot bokplan och innehållscanon utförd; ingen oberoende extern faktagranskning påstås.",
+  "project_revision_at_review": 27,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Grundläggande IT-kunskap men ingen AI- eller hårdvaruspecialisering antas.",
+    "bokovergripande_granskning": "Förtydligat generativ AI som tyngdpunkt utan att utesluta annan maskininlärning; namngivit bokens fyra delar i läsanvisningen.",
+    "consistency": "Fyra delar överensstämmer med kapitelplanen; bevarad avgränsning, fem vägval och båda organisationsperspektiven.",
+    "editorial": "Ingen utfyllnad, ingen övningsstruktur, inga interna redaktionsanteckningar; inga kommande kapitel föregrips i detalj.",
+    "illustrations": "Avstängda enligt användarens uttryckliga val.",
+    "kallkontroll_revision_28": "Tidigare faktagranskning samma datum bevarad; full källspårbarhetskontroll och riktade återkontroller enligt docs/faktakontroll.md. Inga nya externa fakta.",
+    "language": "Kortare och tydligare formuleringar; konsekvent svenska och etablerade termer.",
+    "structure": "Hypotetisk ingress, huvudfråga, syfte, målgrupp och läsanvisning; samtliga obligatoriska delar täcks."
+  },
+  "source_justification": "Inledningen anger bokens syfte, upplägg och avgränsning samt använder ett uttryckligen hypotetiskt scenario. Inga konkreta externa sakuppgifter, statistik, produktuppgifter eller rättsliga påståenden kräver källhänvisningar. Källkraven kvarstår för kommande faktakapitel.",
+  "status": "approved_auto",
+  "summary": "Bokövergripande granskning, en korrigeringsomgång och slutläsning. Förtydligat generativ AI som tyngdpunkt utan att utesluta annan maskininlärning; namngivit bokens fyra delar i läsanvisningen. Intern redaktionell granskning; inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:45:15+00:00"
+}

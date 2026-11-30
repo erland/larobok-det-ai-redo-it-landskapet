@@ -1,0 +1,33 @@
+{
+  "blockers": [],
+  "chapter": "01-vad-ar-annorlunda-med-ai.md",
+  "chapter_sha256": "e7b7f4184341a83eea27facdadfbc31dbd6bf1e7313bf4269acf5f8d9d30a890",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 27,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska IT-arkitekter och IT-ledning utan krav på AI-specialistkunskap; korta hypotetiska exempel, inklusive reglerad myndighet utan rättsliga påståenden.",
+    "bokovergripande_granskning": "Kopplat de fem förändringskrafterna till bokens primära kapitel; behållit etablerade fakta och källor.",
+    "consistency": "Läst mot inledning, bokspecifikation, kapitelplan, canon och terminologi; avgränsning och kapitelansvar bevarade. Ingen annan löpande kapiteltext ändrad.",
+    "editorial": "Slutläst hela kapitlet efter korrigering. Ingen utfyllnad, inga interna redaktionsanteckningar, inga installationsanvisningar. Bevarar grundbegrepp för senare hänvisning i stället för upprepning. Inledningens syfte upprepas bara i den utsträckning som krävs för övergången.",
+    "facts": "Kontrollerat träning/modell, token, acceleratorer, KV-cache, varierande resursbehov, prestandamått, förändrade data och konfabulering. Avgränsat påståenden till relevanta modeller och arbetslaster. Skiljer tekniska egenskaper från villkorade arkitekturbedömningar. Inga prestandasiffror eller aktuella produktversioner. Modellbaserad resultatkvalitet och determinism är olika frågor. Extern kapacitet flyttar ansvar för modellens drift men tar inte bort tjänsteberoenden.",
+    "illustrations": "Inre illustrationer avstängda enligt godkänd plan; en sammanställande texttabell.",
+    "kallkontroll_revision_28": "Tidigare faktagranskning samma datum bevarad; full källspårbarhetskontroll och riktade återkontroller enligt docs/faktakontroll.md. Inga nya externa fakta.",
+    "language": "Korrigerad grammatik, precisare formuleringar och begriplig introduktion av GPU och KV-cache.",
+    "sources": "K001–K006 återlästa 2026-11-30. K001/K002 Google Developers; K003 DOI gav 403, samma artikel läst via arXiv 2309.06180, första sidan även visuellt kontrollerad, samt författarnas vLLM-beskrivning; K004 MLCommons Scenarios & Metrics; K005 Training-Serving Skew; K006 NIST AI 600-1 avsnitt 2.2, tryckt sida 6 även visuellt kontrollerad. Alternativ artikeladress registrerad.",
+    "structure": "Fem tydligt avgränsade förändringskrafter och en kompakt sammanställning som etablerar referensramen för kapitel 2–12."
+  },
+  "status": "approved_auto",
+  "summary": "Bokövergripande granskning, en korrigeringsomgång och slutläsning. Kopplat de fem förändringskrafterna till bokens primära kapitel; behållit etablerade fakta och källor. Intern redaktionell granskning; inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:45:16+00:00"
+}

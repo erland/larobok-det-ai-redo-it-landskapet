@@ -1,0 +1,31 @@
+{
+  "blockers": [],
+  "chapter": "05-natverk-och-lagring.md",
+  "chapter_sha256": "420dc1cda20560e692b0df775acaf074442ef456903f412cf37ff65b344f62a6",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 12,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska vägval, inga installationsanvisningar, hypotetiskt räkneexempel.",
+    "consistency": "Kapitel 1–4, canon och kapitelplan kontrollerade. Behåller gränsen mot kapitel 6, 7 och 10.",
+    "editorial": "Slutläsning, inga arbetsnoteringar eller produktrekommendationer.",
+    "facts": "AllReduce, RDMA/RoCE, lagringsmått, cache, checkpoints och räkneexempel kontrollerade. Överföringstid skiljs från initiering.",
+    "illustrations": "Avstängda enligt bokplan; en tabell.",
+    "language": "Förkortad återkoppling till kapitel 4, preciserade formuleringar.",
+    "sources": "K025–K030 återkontrollerade; K031–K033 tillagda för trafikträngsel, lagringsmått och cache. Leverantörsdokumentation används för mekanismer.",
+    "structure": "Trafikslag, beräkningskommunikation, lagring, belastningstoppar och scenarier i logisk ordning."
+  },
+  "status": "approved_auto",
+  "summary": "En korrigeringsomgång och slutläsning. Sex befintliga källor återkontrollerade och tre kompletterande källor. Räkneexempel verifierat. Inga blockerande brister; intern redaktionell granskning med källkontroll, inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T12:26:24+00:00"
+}

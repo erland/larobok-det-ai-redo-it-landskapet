@@ -1,0 +1,33 @@
+{
+  "blockers": [],
+  "chapter": "03-datorhallar-energi-och-kylning.md",
+  "chapter_sha256": "4e3cc524c18a7a8ea34c4dd89804ebfd1034294e2936dd81fcf3ad21a511be23",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 27,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiskt tekniskt djup, hypotetiska räkneexempel och reglerad organisationskontext utan juridiska påståenden eller installationsråd.",
+    "bokovergripande_granskning": "Förklarat HPC vid första användning; oförändrade dimensionerings- och energiresonemang.",
+    "consistency": "Kontrollerat mot inledning, kapitel 1–2, canon, terminologi, kapitelplan och kvalitetschecklista. Scenario B förtydligat till lokala stöduppgifter utan ändring av den externa inferensmodellen. Avgränsning mot kapitel 4, 10 och 12 bevarad.",
+    "editorial": "Slutläst efter korrigering, inga arbetsnoteringar i läsartexten; ingen teknik- eller produktkatalog. Återanvändning och villkorade investeringsbeslut står i centrum.",
+    "facts": "Kontrollerat effekttäthet, elbelastningsvariationer, fysisk kapacitet, kylprinciper, kylkretsar, redundans och PUE. Räkneexempel verifierade. Inga absoluta effekttäthetsgränser eller universella teknikkrav. Åtskillnad mellan total energi, PUE och arbetslasteffektivitet förtydligad.",
+    "illustrations": "Inga inre illustrationer enligt godkänd bokplan; två sakliga jämförelsetabeller.",
+    "kallkontroll_revision_28": "Tidigare faktagranskning samma datum bevarad; full källspårbarhetskontroll och riktade återkontroller enligt docs/faktakontroll.md. Inga nya externa fakta.",
+    "language": "Koncentrerad och begriplig svenska; förtydligat effekt, energi och redundans.",
+    "sources": "K014–K018 återkontrollerade 2026-11-30 i respektive webbkälla; IEA:s 2025-rapport, ASHRAE:s avsnitt om modernisering, termisk effektivitet och integrerad design samt EPA:s PUE-FAQ. ISO:s fulltext inte verifierad; EPA stöder definitionen. Inga nya källor behövs.",
+    "structure": "Lokala kapacitetsgränser, el, kylning, energi/vatten och villkorade vägval i logisk ordning."
+  },
+  "status": "approved_auto",
+  "summary": "Bokövergripande granskning, en korrigeringsomgång och slutläsning. Förklarat HPC vid första användning; oförändrade dimensionerings- och energiresonemang. Intern redaktionell granskning; inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:45:17+00:00"
+}

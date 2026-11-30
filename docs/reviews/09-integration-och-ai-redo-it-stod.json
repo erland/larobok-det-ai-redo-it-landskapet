@@ -1,0 +1,31 @@
+{
+  "blockers": [],
+  "chapter": "09-integration-och-ai-redo-it-stod.md",
+  "chapter_sha256": "e625fc0c1d329fe273e3638df6a343fee481f5d122489c07a908e23d38b36ec5",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 20,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska integrationskrav och hypotetiskt myndighetsexempel; ingen installationsguide.",
+    "consistency": "Bokplan och canon kontrollerade; scenarier A–D bibehålls. Kapitel 7 äger dataförsörjning, 8 modellåtkomst och orkestrering, 10 tvärgående säkerhet. Kort hänvisning till kapitel 8 om återförsök.",
+    "editorial": "Slutläsning efter preciseringar; inga nya generella plattformskrav eller produktrekommendationer.",
+    "facts": "API-kontrakt, MCP-verktyg, tokenutbyte och tokenhantering, kontroll av åtgärd och händelseidentifiering granskade. Rekommendationer och scenarier är villkorad arkitektursyntes.",
+    "illustrations": "Avstängda enligt bokplan; inga illustrationer.",
+    "language": "Koncentrerade formuleringar, etablerad terminologi.",
+    "sources": "K054–K059 återkontrollerade, K060–K061 tillagda och lästa. Exakt OpenAPI-version länkad; MCP daterad revision, OWASP vägledning.",
+    "structure": "Från återanvändbara funktioner och kontrakt till MCP, behörighet, händelser och vägval."
+  },
+  "status": "approved_auto",
+  "summary": "En korrigeringsomgång och slutläsning. Sex befintliga källor återkontrollerade, två kompletterande källor verifierade. Inga blockerande brister; intern redaktionell granskning med källkontroll, inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:06:27+00:00"
+}

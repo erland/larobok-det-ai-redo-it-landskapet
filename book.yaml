@@ -1,0 +1,43 @@
+title: "Det AI-redo IT-landskapet"
+subtitle: "Från datorhall till IT-stöd – förändrade krav, arkitektur och strategiska vägval"
+author: "Erland Lindmark"
+language: "sv"
+book_kind: "factbook"
+book_type: "strategic_technical_factbook"
+difficulty: "experienced"
+audience: "IT-arkitekter, chefsarkitekter, IT-ledning och teknikstrateger"
+edition: "1"
+version: "0.1"
+date: "2026-11-30"
+rights: "All rights reserved"
+publisher: ""
+cover_image: "assets/cover/cover.png"
+pdf_size: "170x240"
+identifier: "urn:uuid:404fd578-0d82-481a-8231-454cb25c1bbf"
+subject: "Strategisk IT-arkitektur och AI-beredskap"
+description: "Vad behöver förändras i IT-landskapet för att möjliggöra AI, varför och under vilka förutsättningar?"
+project_slug: "ai-redo-it-landskapet"
+chapters:
+  - chapters/00-inledning.md
+  - chapters/01-vad-ar-annorlunda-med-ai.md
+  - chapters/02-ai-arbetslaster-och-driftsattningsalternativ.md
+  - chapters/03-datorhallar-energi-och-kylning.md
+  - chapters/04-berakningsinfrastruktur.md
+  - chapters/05-natverk-och-lagring.md
+  - chapters/06-infrastruktur-och-applikationsplattformar.md
+  - chapters/07-data-och-analysplattformar.md
+  - chapters/08-ai-plattformar.md
+  - chapters/09-integration-och-ai-redo-it-stod.md
+  - chapters/10-sakerhet-robusthet-och-digital-suveranitet.md
+  - chapters/11-alternativa-malarkitekturer.md
+  - chapters/12-att-forbereda-it-landskapet-for-ai.md
+  - chapters/99-kallregister.md
+exports:
+  epub:
+    enabled: true
+    include_text_toc: false
+    toc_depth: 1
+  pdf:
+    enabled: true
+    include_toc_before_introduction: true
+    toc_depth: 3

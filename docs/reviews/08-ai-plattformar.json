@@ -1,0 +1,33 @@
+{
+  "blockers": [],
+  "chapter": "08-ai-plattformar.md",
+  "chapter_sha256": "2300eadeab8d100724538d9ed73eae9c96171f43cb572fa6daee7a6490a31653",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 27,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska förmågor och konkret myndighetsexempel; ingen installationsguide.",
+    "bokovergripande_granskning": "Bevarat gatewayens krav på prövad modell och informationsväg men lagt kontinuitetsavvägningen i kapitel 10.",
+    "consistency": "Bokplan, canon, referensscenarier A–D samt gränsdragning mot kapitel 6–7 och planerade kapitel 9–10 kontrollerade.",
+    "editorial": "Slutläsning; förtydligad modellutbytbarhet, gemensamma beroenden och dubblettrisk; inget krav på separat plattform.",
+    "facts": "Modellalias, servering, gateway, utvärdering, beständigt tillstånd och AI-mätvärden kontrollerade; rekommendationer är villkorad syntes.",
+    "illustrations": "Avstängda enligt bokplan; en tabell.",
+    "kallkontroll_revision_28": "Tidigare faktagranskning samma datum bevarad; full källspårbarhetskontroll och riktade återkontroller enligt docs/faktakontroll.md. Inga nya externa fakta.",
+    "language": "Koncentrerade och preciserade formuleringar.",
+    "sources": "K006 och K048–K052 återkontrollerade. K053 tillagd för återförsök och idempotens. K052 är en utvecklingsversion; produktdokumentation används för mekanismer.",
+    "structure": "Logisk progression från modellregister till vägval; tabellen fungerar som ansvarskarta."
+  },
+  "status": "approved_auto",
+  "summary": "Bokövergripande granskning, en korrigeringsomgång och slutläsning. Bevarat gatewayens krav på prövad modell och informationsväg men lagt kontinuitetsavvägningen i kapitel 10. Intern redaktionell granskning; inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:45:19+00:00"
+}

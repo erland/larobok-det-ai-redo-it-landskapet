@@ -1,0 +1,33 @@
+{
+  "blockers": [],
+  "chapter": "11-alternativa-malarkitekturer.md",
+  "chapter_sha256": "b856e881cb61af2784257c5d23b31cb5e72e31f283d10cba15c378e62fb57dc5",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 27,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska arkitekturalternativ och beslutsstöd, ingen produktkatalog.",
+    "bokovergripande_granskning": "Förtydligat att profilerna även omfattar delat ansvar i hanterade tjänster, att D kan omfatta träning och att egen inferens kan ske i hyrd miljö. Matrisen konsekvent med kapitel 2.",
+    "consistency": "Scenarier A–D jämförda med kapitel 2 och arkitekturområden i kapitel 3–10; inga kumulativa krav eller mognadstrappa.",
+    "editorial": "Slutläsning; inga redaktionella arbetsnoteringar i boktext. Ekonomi och investeringar överlåts till kapitel 12.",
+    "facts": "Källorna stöder angivna mekanismer. Matris, alternativ och myndighetsexempel är villkorad syntes. Lokala stödmodeller, träning kontra inferens och isolering preciserade.",
+    "illustrations": "Avstängda enligt bokplan.",
+    "kallkontroll_revision_28": "Tidigare faktagranskning samma datum bevarad; full källspårbarhetskontroll och riktade återkontroller enligt docs/faktakontroll.md. Inga nya externa fakta.",
+    "language": "Preciserade och koncentrerade formuleringar.",
+    "sources": "K034 CNCF What is a platform och K025 vLLM Distributed inference strategies lästa; inga nya källor.",
+    "structure": "Fyra alternativ, jämförelsematris och hypotetiskt myndighetsexempel; tabellens fem kolumner kontrollerade."
+  },
+  "status": "approved_auto",
+  "summary": "Bokövergripande granskning, en korrigeringsomgång och slutläsning. Förtydligat att profilerna även omfattar delat ansvar i hanterade tjänster, att D kan omfatta träning och att egen inferens kan ske i hyrd miljö. Matrisen konsekvent med kapitel 2. Intern redaktionell granskning; inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:45:19+00:00"
+}

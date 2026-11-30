@@ -1,0 +1,31 @@
+{
+  "blockers": [],
+  "chapter": "10-sakerhet-robusthet-och-digital-suveranitet.md",
+  "chapter_sha256": "98eb82309baf2dc2c41033935a685cd87f179e685b61033611f2d9e772aba28f",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 22,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska arkitekturkrav och hypotetiskt myndighetsexempel; inga installationsanvisningar.",
+    "consistency": "Bokplan, canon och kapitel 2, 8 och 9 kontrollerade; scenarier A–D bibehålls, reservmodell hänvisar till kapitel 8.",
+    "editorial": "Slutläsning, inga generella krav på ny plattform; rättslig prövning av enskild tjänst ligger utanför kapitlet.",
+    "facts": "Tillitsgränser, promptinjektion, integritet och åtkomst till modeller, loggning, återställning och tredjelandsöverföring preciserade; suveränitetsindelning och vägval är villkorad syntes.",
+    "illustrations": "Avstängda enligt bokplan.",
+    "language": "Koncentrerat språk, rättat felaktigt uttryck om beslutsunderlag.",
+    "sources": "K062–K067 återkontrollerade, K068 tillagd. NIST publikationsbeskrivningar, NCSC/OWASP vägledning, IMY exempel och tre kriterier.",
+    "structure": "Tillitsgränser, informationsskydd, leveranskedja, spårbarhet, robusthet och rådighet i sammanhängande ordning."
+  },
+  "status": "approved_auto",
+  "summary": "En korrigeringsomgång och slutläsning; sex befintliga källor återkontrollerade och en kompletterande källa läst. Inga blockerande brister; intern redaktionell granskning med källkontroll, inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:18:01+00:00"
+}
