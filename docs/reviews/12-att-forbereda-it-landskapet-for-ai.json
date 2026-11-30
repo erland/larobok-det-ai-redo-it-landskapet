@@ -1,0 +1,33 @@
+{
+  "blockers": [],
+  "chapter": "12-att-forbereda-it-landskapet-for-ai.md",
+  "chapter_sha256": "1f94fb509bc312b8a7b38270df6feac580da3dc78f52cc425082bd492a568807",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 27,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiskt beslutsstöd för större organisationer och reglerade myndigheter, inte handbok för AI-utveckling.",
+    "bokovergripande_granskning": "Gjort kopplingen mellan fem förändringskrafter, målarkitekturmatris och investeringsbeslut praktisk: konkret krav, evidens, vägval, ansvar och omprövning. Kalkyl oförändrad.",
+    "consistency": "Referensscenarier A–D och kapitel 11 kontrollerade; lokal och hyrd egen inferens skiljs åt; säkerhet och rådighet från kapitel 10 används som krav, inte teknikupprepning.",
+    "editorial": "Slutläsning av kapitel 12; inga arbetsnoteringar i texten. Investeringshorisonter och ordning är villkorad syntes. Bokövergripande granskning genomförd i revision 28.",
+    "facts": "Hypotetisk kalkyl kontrollerad med Python; 300 000 uppgifter per år ger 900 000 kr för båda. Systemgränser, kvalitetskrav, misslyckade försök, kapacitetssteg och flerårig jämförelse preciserade. Ingen marknadsprisprognos.",
+    "illustrations": "Avstängda enligt bokplan.",
+    "kallkontroll_revision_28": "Tidigare faktagranskning samma datum bevarad; full källspårbarhetskontroll och riktade återkontroller enligt docs/faktakontroll.md. Inga nya externa fakta.",
+    "language": "Koncentrerad saklig svenska; precisa begrepp för egen inferens, kostnad och energianvändning.",
+    "sources": "K004 MLCommons Scenarios & Metrics och Benchmarks; K014 IEA What is a data centre?; K069 FinOps for AI Overview, Pricing Models, Quantify Business Value, KPIs and Metrics; K070 Unit Economics, Define Unit Metrics which support Organizational Goals. Alla lästa; inga nya källor.",
+    "structure": "Kravbild, investeringshorisonter, ekonomi, energi, beslutspunkter och avslutning; tabellens tre kolumner kontrollerade."
+  },
+  "status": "approved_auto",
+  "summary": "Bokövergripande granskning, en korrigeringsomgång och slutläsning. Gjort kopplingen mellan fem förändringskrafter, målarkitekturmatris och investeringsbeslut praktisk: konkret krav, evidens, vägval, ansvar och omprövning. Kalkyl oförändrad. Intern redaktionell granskning; inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:45:20+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "blockers": [],
+  "chapter": "02-ai-arbetslaster-och-driftsattningsalternativ.md",
+  "chapter_sha256": "a420fd809975b347d5b5a388e7b3c41f1a969d09dfc399587ede655c0b2c4985",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 27,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Anpassat till IT-arkitekter och IT-ledning, hypotetisk myndighetsmiljö utan obelagda juridiska utsagor.",
+    "bokovergripande_granskning": "Markerat att RAG är ett möjligt, inte obligatoriskt, sätt att realisera B; förtydligat hanterad modellkörning och undvikit upprepad grunddefinition.",
+    "consistency": "Läst mot inledning, kapitel 1, kapitelplan, canon, terminologi och källpolicy. Minskat repetition om interaktiv inferens och batch; scenarier A–D bevarade, ingen mognadstrappa. Tidigare kapitel oförändrade.",
+    "editorial": "Slutläst hela kapiteltexten. Inga arbetsnoteringar i boktexten; inga produktkataloger eller installationsinstruktioner. Något längre efter nödvändiga tekniska preciseringar, utan utfyllnad.",
+    "facts": "Kontrollerat träning, kvalitetsmål, finjustering, inferens, RAG, agentflöden och molntjänstemodeller. Preciseringar om återstartstillstånd, indexbaserad RAG, sökmetoder och överlappande driftsalternativ. Dimensionering och scenarier är villkorade arkitekturbedömningar, inte empiriska resultat.",
+    "illustrations": "Inga inre illustrationer enligt bokplan; två jämförande tabeller.",
+    "kallkontroll_revision_28": "Tidigare faktagranskning samma datum bevarad; full källspårbarhetskontroll och riktade återkontroller enligt docs/faktakontroll.md. Inga nya externa fakta.",
+    "language": "Slutläst efter korrigering; tydligare formuleringar om träning, inferens och driftansvar.",
+    "sources": "K001, K004, K007–K011 återlästa 2026-11-30; MLCommons Scenarios & Metrics, Hugging Face PEFT, NeurIPS abstract, Anthropic What are agents? och Agents, NIST publikationssida med tjänstemodeller. K012 PyTorch checkpointing och K013 Microsoft fulltextsökning/vektorsökning tillagda efter kontroll. Anthropic-källans anmärkning om förändrad verktygsmiljö beaktad; endast arkitekturmönstret används.",
+    "structure": "Träning, finjustering, inferens, sammansatta arbetslaster, driftalternativ, referensscenarier och dimensioneringsunderlag i logisk ordning."
+  },
+  "status": "approved_auto",
+  "summary": "Bokövergripande granskning, en korrigeringsomgång och slutläsning. Markerat att RAG är ett möjligt, inte obligatoriskt, sätt att realisera B; förtydligat hanterad modellkörning och undvikit upprepad grunddefinition. Intern redaktionell granskning; inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T13:45:16+00:00"
+}

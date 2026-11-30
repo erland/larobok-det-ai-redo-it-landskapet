@@ -1,0 +1,24 @@
+# Projektindex
+
+- Titel: Det AI-redo IT-landskapet
+- Profil: factbook / strategic_technical_factbook
+- Revision: 29
+- Kapitelplan: `docs/kapitelplan.md` (12 kapitel)
+- Inledning: automatiskt granskad och godkänd
+- Kapitel 1: automatiskt granskat och godkänt
+- Kapitel 2: automatiskt granskat och godkänt
+- Kapitel 3: automatiskt granskat och godkänt
+- Kapitel 4: automatiskt granskat och godkänt
+- Kapitel 5: automatiskt granskat och godkänt
+- Kapitel 6: automatiskt granskat och godkänt
+- Kapitel 7: automatiskt granskat och godkänt
+- Kapitel 8: automatiskt granskat och godkänt
+- Kapitel 9: automatiskt granskat och godkänt
+- Kapitel 10: automatiskt granskat och godkänt
+- Kapitel 11: automatiskt granskat och godkänt
+- Kapitel 12: automatiskt granskat och godkänt
+- Källor: 70 registrerade; spårbarhet kontrollerad, åtta riktade återkontroller vid bokövergripande granskning
+- Omslag: godkänt av användaren; `assets/cover/cover.png`
+- EPUB/PDF: ej skapade
+- Bokövergripande granskning: genomförd; `docs/bokovergripande-granskning.md`
+- Nästa steg: verifierad PDF-/EPUB-export

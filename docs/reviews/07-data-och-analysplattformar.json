@@ -1,0 +1,31 @@
+{
+  "blockers": [],
+  "chapter": "07-data-och-analysplattformar.md",
+  "chapter_sha256": "827bc409ca3a7fd6a4cba58418f5327e2c9d5ce949e1ab43be64f28135fb0673",
+  "checks": {
+    "audience": "passed",
+    "consistency": "passed",
+    "editorial": "passed",
+    "facts": "passed",
+    "illustrations": "not_applicable",
+    "language": "passed",
+    "sources": "passed",
+    "structure": "passed"
+  },
+  "correction_rounds": 1,
+  "project_revision_at_review": 16,
+  "review_mode": "auto",
+  "review_notes": {
+    "audience": "Strategiska vägval, konkret myndighetsexempel, ingen installationsguide.",
+    "consistency": "Kapitelplan, canon, referensscenarier A–D och tidigare kapitel kontrollerade; modellplattform och integrationsgränssnitt lämnas till kapitel 8–9, tvärgående skydd till kapitel 10.",
+    "editorial": "Slutläsning utan arbetsnoteringar; befintliga analysförmågor bevaras där de fungerar.",
+    "facts": "CDC, DCAT, dokumentuppdelning, sökning, åtkomstkontroll, indexmigration och lakehouse kontrollerade. Råd och scenarier är villkorad syntes.",
+    "illustrations": "Avstängda enligt bokplan; en jämförelsetabell.",
+    "language": "Preciserade och koncentrerade formuleringar.",
+    "sources": "K013 och K041–K046 återkontrollerade; K043 via alternativ dokumentationsutgåva p.g.a. HTTP 403; K047 tillagd. K046 är seminarieunderlag med leverantörskoppling.",
+    "structure": "Informationsbehov, datatyper, metadata, aktualitet, sökning, lakehouse och vägval i logisk ordning."
+  },
+  "status": "approved_auto",
+  "summary": "En korrigeringsomgång och slutläsning. Sju befintliga källor återkontrollerade (K043 via alternativ utgåva), en kompletterande källa. Inga blockerande brister; intern redaktionell granskning med källkontroll, inte oberoende faktagranskning.",
+  "updated_at": "2026-11-30T12:49:44+00:00"
+}

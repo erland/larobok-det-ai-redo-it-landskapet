@@ -1,0 +1,332 @@
+{
+  "canonical_zip_name": "ai-redo-it-landskapet-r029.zip",
+  "chapters": {
+    "count": 13,
+    "hashes": {
+      "chapters/01-vad-ar-annorlunda-med-ai.md": "e7b7f4184341a83eea27facdadfbc31dbd6bf1e7313bf4269acf5f8d9d30a890",
+      "chapters/02-ai-arbetslaster-och-driftsattningsalternativ.md": "a420fd809975b347d5b5a388e7b3c41f1a969d09dfc399587ede655c0b2c4985",
+      "chapters/03-datorhallar-energi-och-kylning.md": "4e3cc524c18a7a8ea34c4dd89804ebfd1034294e2936dd81fcf3ad21a511be23",
+      "chapters/04-berakningsinfrastruktur.md": "659c7c461632f4d0f92cabb2d02762720c43cae392fb75e4685306241bfdf3d2",
+      "chapters/05-natverk-och-lagring.md": "420dc1cda20560e692b0df775acaf074442ef456903f412cf37ff65b344f62a6",
+      "chapters/06-infrastruktur-och-applikationsplattformar.md": "cdab00a3d3c33c0603c96114f9d840fde6846c0ec786f5841f90b6080a82d1e1",
+      "chapters/07-data-och-analysplattformar.md": "827bc409ca3a7fd6a4cba58418f5327e2c9d5ce949e1ab43be64f28135fb0673",
+      "chapters/08-ai-plattformar.md": "2300eadeab8d100724538d9ed73eae9c96171f43cb572fa6daee7a6490a31653",
+      "chapters/09-integration-och-ai-redo-it-stod.md": "e625fc0c1d329fe273e3638df6a343fee481f5d122489c07a908e23d38b36ec5",
+      "chapters/10-sakerhet-robusthet-och-digital-suveranitet.md": "98eb82309baf2dc2c41033935a685cd87f179e685b61033611f2d9e772aba28f",
+      "chapters/11-alternativa-malarkitekturer.md": "b856e881cb61af2784257c5d23b31cb5e72e31f283d10cba15c378e62fb57dc5",
+      "chapters/12-att-forbereda-it-landskapet-for-ai.md": "1f94fb509bc312b8a7b38270df6feac580da3dc78f52cc425082bd492a568807",
+      "chapters/99-kallregister.md": "6face3740851dc8f36b272feb15894db5ed57b1590986c7c97bf81a9bba88374"
+    },
+    "latest": 99
+  },
+  "created_at": "2026-11-30T11:20:36Z",
+  "last_operation": {
+    "changed_files": [
+      "assets/cover/cover.png",
+      "book.yaml",
+      "docs/bokspecifikation.md",
+      "docs/illustration-plan.md",
+      "docs/projektstatus.md",
+      "project-index.md"
+    ],
+    "operation": "Införde användarens godkända omslagsbild utan ändring",
+    "source_revision": 28
+  },
+  "parent_revision": 28,
+  "project_id": "0a26ba83-3f72-452d-9776-142b0f4a60bb",
+  "project_slug": "ai-redo-it-landskapet",
+  "revision": 29,
+  "schema_version": 1,
+  "template": false,
+  "tracked_files": {
+    ".github/workflows/01-validate.yml": {
+      "bytes": 292,
+      "sha256": "56c504376f59ec4a5a7ab59ab29be43784f636f832af5c6e98f14b694c15afb7"
+    },
+    ".github/workflows/02-build-preview.yml": {
+      "bytes": 1196,
+      "sha256": "e88aaffff011c8cde3a28299a22064a8ead0606ee966fde0c45ce613673e0047"
+    },
+    ".github/workflows/03-release.yml": {
+      "bytes": 1699,
+      "sha256": "16f1070e5823afacd170e026de6b297354526066a42639c70cd26362408903d3"
+    },
+    "README.md": {
+      "bytes": 2626,
+      "sha256": "6102f354a6a28647641e8f00dd58230a714646389bedcf2c40c766420a3072f6"
+    },
+    "assets/cover/README.md": {
+      "bytes": 55,
+      "sha256": "9ae0299913b2c9ecc17c81203421c3f106ff095fbdea0985f449d2fb562b7c10"
+    },
+    "assets/cover/cover.png": {
+      "bytes": 1963241,
+      "sha256": "b513b3a991e654e7216c9666820fb89347cd2d83cd4522c549da92e69614cd09"
+    },
+    "assets/image-prompts/README.md": {
+      "bytes": 71,
+      "sha256": "b50a8f92cd321ad174fb2991e1d2e9f931ae67bcd5a84b94957dea4fcef2cf9a"
+    },
+    "assets/image-prompts/cover.md": {
+      "bytes": 339,
+      "sha256": "1f50c1e021e58ac1281520b3ed6cf1e619ee724f3ea37d22bc17ee4240df6419"
+    },
+    "assets/images/README.md": {
+      "bytes": 91,
+      "sha256": "3ca661eed049895bf1314529400eb0e2719817b82569f15b58aeb794a7966fa3"
+    },
+    "book.yaml": {
+      "bytes": 1596,
+      "sha256": "56e6bfbfb2428f2fd69ce62fde74e9e52f34f326e39dc516fde6767d049dac49"
+    },
+    "chapters/00-inledning.md": {
+      "bytes": 3518,
+      "sha256": "79d1a5e6e83e75abbafc227aebcd45f7a98cf82ffdb41f59c180881402d45acc"
+    },
+    "chapters/01-vad-ar-annorlunda-med-ai.md": {
+      "bytes": 12300,
+      "sha256": "e7b7f4184341a83eea27facdadfbc31dbd6bf1e7313bf4269acf5f8d9d30a890"
+    },
+    "chapters/02-ai-arbetslaster-och-driftsattningsalternativ.md": {
+      "bytes": 13922,
+      "sha256": "a420fd809975b347d5b5a388e7b3c41f1a969d09dfc399587ede655c0b2c4985"
+    },
+    "chapters/03-datorhallar-energi-och-kylning.md": {
+      "bytes": 12206,
+      "sha256": "4e3cc524c18a7a8ea34c4dd89804ebfd1034294e2936dd81fcf3ad21a511be23"
+    },
+    "chapters/04-berakningsinfrastruktur.md": {
+      "bytes": 12284,
+      "sha256": "659c7c461632f4d0f92cabb2d02762720c43cae392fb75e4685306241bfdf3d2"
+    },
+    "chapters/05-natverk-och-lagring.md": {
+      "bytes": 10152,
+      "sha256": "420dc1cda20560e692b0df775acaf074442ef456903f412cf37ff65b344f62a6"
+    },
+    "chapters/06-infrastruktur-och-applikationsplattformar.md": {
+      "bytes": 12215,
+      "sha256": "cdab00a3d3c33c0603c96114f9d840fde6846c0ec786f5841f90b6080a82d1e1"
+    },
+    "chapters/07-data-och-analysplattformar.md": {
+      "bytes": 11646,
+      "sha256": "827bc409ca3a7fd6a4cba58418f5327e2c9d5ce949e1ab43be64f28135fb0673"
+    },
+    "chapters/08-ai-plattformar.md": {
+      "bytes": 12765,
+      "sha256": "2300eadeab8d100724538d9ed73eae9c96171f43cb572fa6daee7a6490a31653"
+    },
+    "chapters/09-integration-och-ai-redo-it-stod.md": {
+      "bytes": 10877,
+      "sha256": "e625fc0c1d329fe273e3638df6a343fee481f5d122489c07a908e23d38b36ec5"
+    },
+    "chapters/10-sakerhet-robusthet-och-digital-suveranitet.md": {
+      "bytes": 12836,
+      "sha256": "98eb82309baf2dc2c41033935a685cd87f179e685b61033611f2d9e772aba28f"
+    },
+    "chapters/11-alternativa-malarkitekturer.md": {
+      "bytes": 12489,
+      "sha256": "b856e881cb61af2784257c5d23b31cb5e72e31f283d10cba15c378e62fb57dc5"
+    },
+    "chapters/12-att-forbereda-it-landskapet-for-ai.md": {
+      "bytes": 12939,
+      "sha256": "1f94fb509bc312b8a7b38270df6feac580da3dc78f52cc425082bd492a568807"
+    },
+    "chapters/99-kallregister.md": {
+      "bytes": 13963,
+      "sha256": "6face3740851dc8f36b272feb15894db5ed57b1590986c7c97bf81a9bba88374"
+    },
+    "chapters/kapitelmall-faktabok.md": {
+      "bytes": 337,
+      "sha256": "66f5e412396793af328b5fb1b5bbd4dec3412a62b3db4f4fdb00b97639d5f53c"
+    },
+    "chapters/kapitelmall-larobok.md": {
+      "bytes": 291,
+      "sha256": "84280ff1d5ca1f3743a8103d6e3342030e7055293ef947c7b2d07002287a7957"
+    },
+    "code/README.md": {
+      "bytes": 56,
+      "sha256": "6e24dcdfa47615f15207b592e216103956f6511dcdb64c4be75c2c191dc3b5e7"
+    },
+    "docs/bokovergripande-granskning.md": {
+      "bytes": 5544,
+      "sha256": "5b74c194744e03e6f83086d98fd8bd37ccab97f1718e03b41af352d5f52d79ff"
+    },
+    "docs/bokspecifikation.md": {
+      "bytes": 3142,
+      "sha256": "e798e906d559e2e0477974ed9f691eb090c5e5318bb84ba99f84bf5dd5cba7cb"
+    },
+    "docs/export-guide.md": {
+      "bytes": 2170,
+      "sha256": "2ffa8dded09f00bca0216a6ed3e708585785b65f88a3cc48d1ab091e2f750327"
+    },
+    "docs/faktakontroll.md": {
+      "bytes": 25079,
+      "sha256": "d2f241233fa40955acd605e37e8607c3c3a46f631a299f82c0aa2f695ff5a2b6"
+    },
+    "docs/illustration-plan.md": {
+      "bytes": 491,
+      "sha256": "aea0cdff0d946d04e240023e02c9752422426d07fc2c0c96ca2790396c626454"
+    },
+    "docs/innehalls-canon.md": {
+      "bytes": 3233,
+      "sha256": "2d7f455fd8376ce6bb4d536f8ef85c8671ca604c75a4657587fe2e625fb2c989"
+    },
+    "docs/kallpolicy.md": {
+      "bytes": 2407,
+      "sha256": "f2128b8a0e7d302da36096718e8c181dbaba0f7a2234caa57a7b5b334166673b"
+    },
+    "docs/kapitelplan.md": {
+      "bytes": 4057,
+      "sha256": "8e59550f63c0e3cb3f3a664aab8b3e39f3dac355d7134ead8599de4a60463abc"
+    },
+    "docs/projektstatus.md": {
+      "bytes": 5002,
+      "sha256": "4714b00e56c8f757b69de78d8af6b34b9b8515b4f7ca0f9377ab23a9a51fa715"
+    },
+    "docs/quality-checklist.md": {
+      "bytes": 3263,
+      "sha256": "ce7880b8a8c23c14fa1b30a7f7663ab3beed5451210f828c0171ef2b8dc9bfa1"
+    },
+    "docs/reviews/00-inledning.json": {
+      "bytes": 2532,
+      "sha256": "c5a81dbf4bbe84a77f8a6c7ddc997fde338cd78cc8aeabfdb9cd94f24deaa125"
+    },
+    "docs/reviews/01-vad-ar-annorlunda-med-ai.json": {
+      "bytes": 3113,
+      "sha256": "82b25ddc32ad000198284d6ebbea1082a3fa63868f4d32c8771426cbc7dadb71"
+    },
+    "docs/reviews/02-ai-arbetslaster-och-driftsattningsalternativ.json": {
+      "bytes": 2977,
+      "sha256": "b54cb5178ca99c01325024fdd261822a0047ad3aa587d4d6901b804e2650c773"
+    },
+    "docs/reviews/03-datorhallar-energi-och-kylning.json": {
+      "bytes": 2685,
+      "sha256": "92e8f1617a8e17889e0ecf3982b491e80f38081f2e37a73f2e85d99ff0c7730f"
+    },
+    "docs/reviews/04-berakningsinfrastruktur.json": {
+      "bytes": 2287,
+      "sha256": "5bd60adc8bb45d88d07c0d23918b3c9500f408a163e1916f62059f281474efeb"
+    },
+    "docs/reviews/05-natverk-och-lagring.json": {
+      "bytes": 1727,
+      "sha256": "8f234eecf7ecce31b5c7e02d58a420f67d8d7e525e6a6f3f5bfb6d358988cb42"
+    },
+    "docs/reviews/06-infrastruktur-och-applikationsplattformar.json": {
+      "bytes": 1914,
+      "sha256": "8b05b1ac5c15600fbd47b2d8c0470c14ae51c7f473a44fba442d9d8bf11e9a2a"
+    },
+    "docs/reviews/07-data-och-analysplattformar.json": {
+      "bytes": 1865,
+      "sha256": "313346329cba6de580c3e0790a3c82991149a673356cccb8c1ceb4a3ff5ebfa6"
+    },
+    "docs/reviews/08-ai-plattformar.json": {
+      "bytes": 2139,
+      "sha256": "be2ecb364bf4c7d592f1749a8b79084ed1badd30917d798cf30fdf6a637d5b74"
+    },
+    "docs/reviews/09-integration-och-ai-redo-it-stod.json": {
+      "bytes": 1904,
+      "sha256": "0942b13945d4e62cf1172c5554f0a42ffe0d27d667715b3b500afbd3039a0995"
+    },
+    "docs/reviews/10-sakerhet-robusthet-och-digital-suveranitet.json": {
+      "bytes": 1869,
+      "sha256": "c068e1b3143c4086b877d65867a2c0a94d33131e0aa2e81411242c3261381622"
+    },
+    "docs/reviews/11-alternativa-malarkitekturer.json": {
+      "bytes": 2265,
+      "sha256": "0f449f43884a7b9a7c85d62da9870ae61cd3e47bbb84966131399eaba411e0f2"
+    },
+    "docs/reviews/12-att-forbereda-it-landskapet-for-ai.json": {
+      "bytes": 2708,
+      "sha256": "8d819976b5b1151bad320328f7f8f29424a96365c20b60414eb129f8c50bf08f"
+    },
+    "docs/reviews/README.md": {
+      "bytes": 772,
+      "sha256": "5840e53d4df2e7685240bbdbaeee7d0e1e852e730bc22745182f2a64a5daaee4"
+    },
+    "docs/terminologi.md": {
+      "bytes": 5301,
+      "sha256": "4c06cc655a75401528ef9b3b7cf18570dc9b1e518c2df462f4e0317ab0d6d7af"
+    },
+    "examples/README.md": {
+      "bytes": 71,
+      "sha256": "3f3e5d2ac0800028ddb7bf134d332ed4b5ff3b629246b221606a014c05d5f550"
+    },
+    "exercises/README.md": {
+      "bytes": 85,
+      "sha256": "ba26bddfad8c4db99c5c8dd518f96af7dcf1c4a6264dd355f5d227940e55ec6b"
+    },
+    "exports/README.md": {
+      "bytes": 105,
+      "sha256": "abaaec6a496f86407595ef68af33ab4abe94a9a03c7f4410d1a0c51815db0c89"
+    },
+    "exports/exportlogg.md": {
+      "bytes": 93,
+      "sha256": "f46cb68df4c310e24d7ceb62ba1f6c4eed5c6bb9ff11c7c5ff85dd33b3094d58"
+    },
+    "project-index.md": {
+      "bytes": 1102,
+      "sha256": "f051fb2442385f939e7986dd8d258da8ccc4cb3fce849a34bd2e4e7784941a42"
+    },
+    "publishing/build-notes.md": {
+      "bytes": 439,
+      "sha256": "41ea9b200a768f1f55a5fd86ee6a278907f994274ca548cf742225579e50202c"
+    },
+    "publishing/epub.css": {
+      "bytes": 569,
+      "sha256": "aee9b81d1a7fab1d266527b0cfd80675ff5b7bd8bca83ddae2c98bb86d2badef"
+    },
+    "publishing/fix-epub-after-pandoc.py": {
+      "bytes": 4105,
+      "sha256": "ccd52f3320b809eccc24d0e314893f7ec70681e145c4bfd94d3b23424451b0b3"
+    },
+    "publishing/pdf-filter.lua": {
+      "bytes": 2187,
+      "sha256": "d1386495705a3f519f872f9e355869341e78b5bc0d47b6ed6137f86cc6229a65"
+    },
+    "publishing/pdf-template.tex": {
+      "bytes": 3006,
+      "sha256": "4fe482d302430c7962bc619147bf8d388e4466171e988db61fcf4664456241ec"
+    },
+    "revision-log.md": {
+      "bytes": 12168,
+      "sha256": "c97f25e5cb62ab8dd624187428b1d0bb7e1245706763e7b8382d67f60fcaad38"
+    },
+    "scripts/book_references.py": {
+      "bytes": 4622,
+      "sha256": "28b5176acb62d07b16c5a2136044d432009acc8e57373abf9d82ac567e9e4bb6"
+    },
+    "scripts/build_book.py": {
+      "bytes": 1498,
+      "sha256": "1a9e00d2fff97e27ab6841b15fc6c37139a5a8a1a1bf04b59b3a62531f81e973"
+    },
+    "scripts/chapter_review.py": {
+      "bytes": 5940,
+      "sha256": "418e285884f0a8ea4a5c31aa2619a2b402a740e680fe4c8a96bab6347602e5d3"
+    },
+    "scripts/export-book.py": {
+      "bytes": 9202,
+      "sha256": "b3fce47d4a715f664bae465fe769761009e44596751abba941492c474a8c5497"
+    },
+    "scripts/export-book.sh": {
+      "bytes": 89,
+      "sha256": "cfb607edff8c8da14ec86e89352efabe27a06807666fc722ea4594e19de62b31"
+    },
+    "scripts/project_integrity.py": {
+      "bytes": 6443,
+      "sha256": "97f26bb87bf257e431128c520e00f21005ca81b7ba719c14a56e6325a0926170"
+    },
+    "scripts/render_diagrams.py": {
+      "bytes": 4993,
+      "sha256": "ee5306ab35f78d5ab0baef4b5225bd92ae74b370cbc6d2586aee892dac7406c8"
+    },
+    "scripts/validate_exports.py": {
+      "bytes": 4467,
+      "sha256": "2bed75c2b92cd913908b0cd0c7e38924bde53ca153feebf8dd6f88ad4714dbb7"
+    },
+    "scripts/validate_project.py": {
+      "bytes": 7832,
+      "sha256": "7bfc4efda9947a855c979019864423f80d47e531d92855d02f64643a0887208a"
+    }
+  },
+  "updated_at": "2026-11-30T13:52:20Z"
+}
